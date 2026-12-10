@@ -28,3 +28,10 @@ A 28-week, day-by-day learning workspace for a React/Next.js engineer learning P
 
 ## Recommended workflow
 Use one branch per project or feature, make small commits, run tests before committing, and keep secrets out of Git. Do not mark a day complete until its coding deliverable is attempted and explained.
+
+
+## Detailed daily tutor lessons
+
+Every study day has a separate Markdown tutor lesson under `curriculum/week-XX/day-YY.md`. Each lesson includes outcomes, a two-hour schedule, concept explanations, guided code, JavaScript/TypeScript comparisons, exercises, a practical assignment, verification matrix, common mistakes, quiz, definition of done, reflection and a copy-ready AI tutor prompt. Each week also includes a review day.
+
+Start here: [Week 1, Day 1](curriculum/week-01/day-01.md) · [All 168 days](DAY-BY-DAY-PLAN.md) · [AI tutor instructions](AI_TUTOR_PROMPT.md) · [Progress tracker](PROGRESS.md).

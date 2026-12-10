@@ -1,27 +1,47 @@
-# Week 11 Review — FastAPI foundations
+# Week 11 – Day 7: Weekly Review, Assessment and Recovery
 
-**Scheduled:** 19–25 Feb 2027
+**Week:** FastAPI foundations  
+**Dates:** 19–25 Feb 2027  
+**Time:** Optional 60–120 minutes; rest is valid.
+
+## Purpose
+
+Consolidate the six study sessions, identify gaps, and decide whether you are ready for the next week. This is not a new-topic day. If you are tired, take the rest day and do a short review later.
 
 ## Review checklist
-- [ ] I completed the six study-day lessons or documented what remains.
-- [ ] I ran the code and attempted each practical task.
-- [ ] I reviewed errors and fixed the important ones.
-- [ ] I committed the week's work to Git.
-- [ ] I updated `PROGRESS.md`.
-- [ ] I can explain the week's key concepts without reading notes.
 
-## Weekly assessment
-Score each area from 0–100:
-- Concept understanding (20%): 
-- Coding exercises (25%):
-- Practical assignment (35%):
-- Code quality and explanation (20%):
+- [ ] Revisit Day 1: **FastAPI setup and ASGI**. Explain the main idea without reading the lesson.
+- [ ] Revisit Day 2: **Path and query parameters**. Explain the main idea without reading the lesson.
+- [ ] Revisit Day 3: **Pydantic models**. Explain the main idea without reading the lesson.
+- [ ] Revisit Day 4: **Response models and errors**. Explain the main idea without reading the lesson.
+- [ ] Revisit Day 5: **CRUD and OpenAPI**. Explain the main idea without reading the lesson.
+- [ ] Revisit Day 6: **Product catalogue API**. Explain the main idea without reading the lesson.
 
-**Target:** 80% or higher. If below 80%, identify weak topics and schedule revision before progressing.
+## Practical assessment
 
-## Reflection
-- Strongest topic:
-- Most difficult topic:
-- What I will revise:
-- What I can now build:
-- Next week's preparation:
+1. Rebuild or extend one small example from memory.
+2. Demonstrate one normal case and one failure/edge case.
+3. Explain the execution flow and one design trade-off.
+4. Review your code for naming, duplication, error handling, tests and security.
+5. List three concepts you can now explain and up to three that need revision.
+
+## Scorecard
+
+Rate each area from 1 (not yet understood) to 5 (can explain and implement independently):
+
+| Area | Score (1–5) | Evidence / gap |
+|---|---:|---|
+| Concept understanding | | |
+| Hands-on exercises | | |
+| Practical assignment | | |
+| Code quality and explanation | | |
+
+Target: 80% or higher. If below target, schedule focused revision before moving on. Do not rush just to stay on calendar.
+
+## AI tutor review prompt
+
+> Review my Week 11 work. Ask me to explain each day's key concepts, inspect the code or evidence I provide, and quiz me on failure cases and trade-offs. Score concept understanding (20%), exercises (25%), assignment (35%), and code quality/explanation (20%). Identify gaps and give me a focused remediation plan. Do not claim that I completed work you have not seen. Provide a concise update for `PROGRESS.md`.
+
+## Progress update
+
+Update `PROGRESS.md` with completed days supported by evidence, the weekly score, unresolved gaps and the next week's starting point.
